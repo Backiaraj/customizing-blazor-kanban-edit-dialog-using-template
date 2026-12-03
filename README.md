@@ -8,46 +8,55 @@ This sample shows how to replace the default edit dialog with a custom template 
 
 ## Features
 
-- Custom dialog templates for card editing
-- Dialog-driven create/update/delete examples
-- Example bindings between dialog fields and card data
+- **Custom edit dialog templates** - Demonstrates how to customize the default Kanban edit dialog using Blazor templates.
+- **Personalized editing experience** - Creates a tailored interface for editing card details based on application requirements.
+- **Custom form layouts** - Organizes editing fields with flexible layouts to improve usability and data entry.
+- **Template-based dialog customization** - Replaces the default dialog content with fully customized UI elements.
+- **Rich editor controls** - Integrates Syncfusion input components such as TextBox, DropDownList, DatePicker, and other form controls within the edit dialog.
+- **Dynamic data binding** - Binds form controls directly to Kanban card data for seamless editing and updates.
+- **Improved user experience** - Displays relevant information in a structured format to simplify task management workflows.
+- **Validation support** - Enables input validation within the customized edit dialog to maintain data integrity.
+- **Syncfusion Kanban integration** - Showcases edit dialog customization capabilities available in the Syncfusion Blazor Kanban component.
 
-## Getting Started
-
-### Prerequisites
+## Prerequisites
 
 * [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
-* Visual Studio 2026 or [Visual Studio Code](https://code.visualstudio.com/)
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-### Clone the repository
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`CustomKanbanEditDialog.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomKanbanEditDialog.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-git clone https://github.com/SyncfusionExamples/customizing-blazor-kanban-edit-dialog-using-template.git
-cd customizing-blazor-kanban-edit-dialog-using-template
+dotnet restore
 ```
 
-### Run with Visual Studio
-
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
+* Run the application:
 
 ```bash
-# Restore dependencies
-dotnet restore
-
-# Run the project
 dotnet run
 ```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## References
 
 **Documentation**: https://help.syncfusion.com/gantt-sdk/blazor/kanban/dialog
 
-**Online sample**: https://blazor.syncfusion.com/demos/kanban/dialog-editing?theme=fluent2
+**Online example**: https://blazor.syncfusion.com/demos/kanban/dialog-editing?theme=fluent2
 
 ## Troubleshooting & support
 
